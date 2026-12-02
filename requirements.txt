@@ -1,0 +1,13 @@
+# Dependensi tanpa penguncian versi.
+# Versi lingkungan eksperimen asli belum diverifikasi.
+# Belum diaudit terhadap seluruh impor notebook.
+# google.colab disediakan oleh Google Colab.
+
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+joblib
+threadpoolctl
+ipython
